@@ -1,0 +1,49 @@
+# Lanterna Rubra control repo.
+#
+# This file marks the root of the control repo: `lr` looks for it in the current directory
+# and its parents. Recipes live under recipes/, policies under policies/, exemptions under
+# exemptions/, templates for fixes under templates/.
+#
+# Everything below the first two lines configures the server and is optional: none of it is
+# needed to write, test and run recipes locally. See docs/configuration.md.
+apiVersion: lanterna-rubra/v1
+kind: Config
+
+# The accounts whose repositories are evaluated. The GitHub App must be installed on each.
+#
+# `mode: read-only` is also the default: the server reads, scores and reports, and opens no
+# pull request — whatever the App is allowed to do. Nothing is written to a repository until a
+# connection says `mode: read-write` here, in a reviewed commit.
+connections:
+  - id: cho-js
+    provider: github
+    organization: cho-js
+    mode: read-only
+  - id: ziv
+    provider: github
+    organization: ziv
+    mode: read-only
+
+# Every night at 01:00, only what changed; everything again once a week.
+schedule:
+  cron: "0 1 * * *"
+  timezone: Asia/Jerusalem
+  fullRunEveryDays: 7
+
+# What is left out of the inventory's scope. These are the defaults.
+scope:
+  exclude:
+    archived: true
+    disabled: true
+    empty: true
+    forks: true
+
+# How results become a score. These are the defaults.
+scoring:
+  weights: { critical: 10, high: 5, medium: 2, low: 1 }
+  grades: { A: 90, B: 75, C: 60, D: 40 }
+  criticalCap: C
+
+# Scores are also kept per value of these attributes, besides per organization and visibility.
+rollups:
+  dimensions: [languages]

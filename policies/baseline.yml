@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lanterna-rubra/lanterna-rubra/main/packages/declarative/schema/policy.schema.json
+#
+# A policy says which recipes apply to which repositories, and how much they count.
+#
+#   enforcement: enforced   counts in the repository's score
+#                advisory   evaluated and shown, outside the score — where a new standard starts
+#                off        not evaluated here, even if a policy of lower priority applies it
+#
+# Where two policies that match a repository mention the same recipe, the one with the higher
+# priority decides. A recipe no matching policy mentions is not evaluated.
+apiVersion: lanterna-rubra/v1
+kind: Policy
+metadata:
+  name: baseline
+  priority: 0
+  description: What every repository is held to.
+spec:
+  # Every repository. To narrow it down:
+  # selector:
+  #   attributes: { visibility: public, topics: [service, library] }
+  #   exclude:
+  #     - repo: "github:your-organization/sandbox-*"
+  recipes:
+    - id: changelog-exists
+      enforcement: advisory
+    - id: ci-workflow-exists
+      enforcement: enforced
+    - id: codeowners-exists
+      enforcement: enforced
+    - id: codeowners-members-valid
+      enforcement: enforced
+    - id: codeowners-syntax-valid
+      enforcement: enforced
+    - id: default-branch-name
+      enforcement: enforced
+    - id: default-branch-protected
+      enforcement: enforced
+    - id: default-branch-requires-review
+      enforcement: enforced
+    - id: gitignore-exists
+      enforcement: enforced
+    - id: license-exists
+      enforcement: enforced
+    - id: no-large-binaries
+      enforcement: enforced
+    - id: readme-exists
+      enforcement: enforced
+    - id: recently-active
+      enforcement: enforced
+    - id: repo-has-description
+      enforcement: enforced
+    - id: security-policy-exists
+      enforcement: enforced

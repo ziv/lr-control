@@ -1,0 +1,13 @@
+{
+  "name": "control",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "lr test",
+    "validate": "lr validate"
+  },
+  "devDependencies": {
+    "@lanterna-rubra/sdk": "^0.2.0",
+    "@types/bun": "latest"
+  }
+}
