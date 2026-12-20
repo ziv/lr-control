@@ -19,13 +19,10 @@ connections:
     provider: github
     organization: cho-js
     mode: read-only
-  # Pull requests may be opened here. The mode is a connection's, so it holds for every
-  # repository of the account; nothing is opened by itself while every policy leaves the fix
-  # mode at `manual`. Fixes are tried on ziv/help.
   - id: ziv
     provider: github
     organization: ziv
-    mode: read-write
+    mode: read-only
   - id: ldrawjs
     provider: github
     organization: ldrawjs
