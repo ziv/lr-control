@@ -23,6 +23,14 @@ connections:
     provider: github
     organization: ziv
     mode: read-only
+  - id: ldrawjs
+    provider: github
+    organization: ldrawjs
+    mode: read-only
+  - id: opentiles
+    provider: github
+    organization: opentiles
+    mode: read-only
 
 # Every night at 01:00, only what changed; everything again once a week.
 schedule:
