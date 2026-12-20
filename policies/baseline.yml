@@ -20,34 +20,51 @@ spec:
   #   attributes: { visibility: public, topics: [service, library] }
   #   exclude:
   #     - repo: "github:your-organization/sandbox-*"
+  # No fix can be asked for, and none is opened by itself, wherever this policy decides.
+  # A recipe added here gets the same line; policies/help-fixes.yml is the one exception.
   recipes:
     - id: changelog-exists
       enforcement: advisory
+      fix: { mode: disabled }
     - id: ci-workflow-exists
       enforcement: enforced
+      fix: { mode: disabled }
     - id: codeowners-exists
       enforcement: enforced
+      fix: { mode: disabled }
     - id: codeowners-members-valid
       enforcement: enforced
+      fix: { mode: disabled }
     - id: codeowners-syntax-valid
       enforcement: enforced
+      fix: { mode: disabled }
     - id: default-branch-name
       enforcement: enforced
+      fix: { mode: disabled }
     - id: default-branch-protected
       enforcement: enforced
+      fix: { mode: disabled }
     - id: default-branch-requires-review
       enforcement: enforced
+      fix: { mode: disabled }
     - id: gitignore-exists
       enforcement: enforced
+      fix: { mode: disabled }
     - id: license-exists
       enforcement: enforced
+      fix: { mode: disabled }
     - id: no-large-binaries
       enforcement: enforced
+      fix: { mode: disabled }
     - id: readme-exists
       enforcement: enforced
+      fix: { mode: disabled }
     - id: recently-active
       enforcement: enforced
+      fix: { mode: disabled }
     - id: repo-has-description
       enforcement: enforced
+      fix: { mode: disabled }
     - id: security-policy-exists
       enforcement: enforced
+      fix: { mode: disabled }

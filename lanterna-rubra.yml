@@ -19,10 +19,13 @@ connections:
     provider: github
     organization: cho-js
     mode: read-only
+  # Pull requests may be opened here. The mode is a connection's and holds for the whole
+  # account, so the policies narrow it: policies/baseline.yml disables every fix everywhere,
+  # and policies/help-fixes.yml allows them again in ziv/help alone.
   - id: ziv
     provider: github
     organization: ziv
-    mode: read-only
+    mode: read-write
   - id: ldrawjs
     provider: github
     organization: ldrawjs

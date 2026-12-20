@@ -1,0 +1,25 @@
+apiVersion: lanterna-rubra/v1
+kind: Policy
+metadata:
+  name: help-fixes
+  priority: 10
+  description: The one repository where fixes may be asked for.
+spec:
+  selector:
+    attributes:
+      full_name: ziv/help
+  # Only the recipes that have a fix. For these the entry here decides, whole; every other
+  # recipe is still decided by the baseline. `manual`: a person asks, nothing opens by itself.
+  recipes:
+    - id: changelog-exists
+      enforcement: advisory
+      fix: { mode: manual }
+    - id: codeowners-members-valid
+      enforcement: enforced
+      fix: { mode: manual }
+    - id: gitignore-exists
+      enforcement: enforced
+      fix: { mode: manual }
+    - id: readme-exists
+      enforcement: enforced
+      fix: { mode: manual }
