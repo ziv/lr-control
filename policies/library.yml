@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lanterna-rubra/lanterna-rubra/main/packages/declarative/schema/policy.schema.json
+#
+# The recipes of the community library that say what the standard catalog's fourteen say.
+# Advisory while both are evaluated side by side: shown, outside the score.
+apiVersion: lanterna-rubra/v1
+kind: Policy
+metadata:
+  name: library
+  priority: 0
+  description: The community library's counterparts of the standard catalog, on trial.
+spec:
+  recipes:
+    - id: contents-ci-pipeline-exists
+      enforcement: advisory
+    - id: contents-gitignore-exists
+      enforcement: advisory
+    - id: contents-no-large-files
+      enforcement: advisory
+    - id: docs-license-exists
+      enforcement: advisory
+    - id: docs-readme-exists
+      enforcement: advisory
+    - id: docs-security-policy-exists
+      enforcement: advisory
+    - id: ownership-codeowners-exists
+      enforcement: advisory
+    - id: ownership-codeowners-owners-exist
+      enforcement: advisory
+    - id: ownership-codeowners-syntax-valid
+      enforcement: advisory
+    - id: settings-default-branch-name
+      enforcement: advisory
+    - id: settings-default-branch-protected
+      enforcement: advisory
+    - id: settings-default-branch-requires-review
+      enforcement: advisory
+    - id: settings-has-description
+      enforcement: advisory
+    - id: settings-recently-active
+      enforcement: advisory

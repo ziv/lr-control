@@ -46,6 +46,15 @@ scope:
     empty: true
     forks: true
 
+# Packages of recipes from the community library. Their recipes are in the catalog; a policy
+# says which of them apply.
+catalog:
+  packages:
+    - "@lanterna-rubra/recipes-contents"
+    - "@lanterna-rubra/recipes-docs"
+    - "@lanterna-rubra/recipes-ownership"
+    - "@lanterna-rubra/recipes-settings"
+
 # How results become a score. These are the defaults.
 scoring:
   weights: { critical: 10, high: 5, medium: 2, low: 1 }

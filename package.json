@@ -7,7 +7,13 @@
     "validate": "lr validate"
   },
   "devDependencies": {
-    "@lanterna-rubra/sdk": "^0.2.0",
+    "@lanterna-rubra/sdk": "^0.4.0",
     "@types/bun": "latest"
+  },
+  "dependencies": {
+    "@lanterna-rubra/recipes-contents": "0.1.0",
+    "@lanterna-rubra/recipes-docs": "0.1.0",
+    "@lanterna-rubra/recipes-ownership": "0.1.0",
+    "@lanterna-rubra/recipes-settings": "0.1.0"
   }
 }

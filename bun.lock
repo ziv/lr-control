@@ -4,26 +4,38 @@
   "workspaces": {
     "": {
       "name": "control",
+      "dependencies": {
+        "@lanterna-rubra/recipes-contents": "0.1.0",
+        "@lanterna-rubra/recipes-docs": "0.1.0",
+        "@lanterna-rubra/recipes-ownership": "0.1.0",
+        "@lanterna-rubra/recipes-settings": "0.1.0",
+      },
       "devDependencies": {
-        "@lanterna-rubra/sdk": "^0.2.0",
+        "@lanterna-rubra/sdk": "^0.4.0",
         "@types/bun": "latest",
       },
     },
   },
   "packages": {
-    "@lanterna-rubra/core": ["@lanterna-rubra/core@0.2.0", "", { "dependencies": { "diff": "^9.0.0", "handlebars": "^4.7.10", "yaml": "^2.9.1" } }, "sha512-MhwrkiEVXB16vaI8IpEZ2qBSenzL6YrWBwKPD2kOanFuJrpMqWpqSxdUYPETFjkhsCo5C8m1GymrVaPV6w2x8Q=="],
+    "@lanterna-rubra/core": ["@lanterna-rubra/core@0.4.0", "", { "dependencies": { "handlebars": "^4.7.10", "yaml": "^2.9.1" } }, "sha512-rY6q1H6Cv79kMdyTzg6OWoj03xjNNeibbnHsy6MIPvCNX0Twt6LdBgemb3uaDbyIBPg2v9FqYW7ztFXYAY1V4g=="],
 
-    "@lanterna-rubra/declarative": ["@lanterna-rubra/declarative@0.2.0", "", { "dependencies": { "@lanterna-rubra/core": "0.2.0", "jsonc-parser": "^3.3.1", "yaml": "^2.9.1", "zod": "^4.6.7" } }, "sha512-2HHvVc+0noxadwFkTPLEMe/+9GhapfD89JgSlqRaY3up+ZWEA0zXHDbkgn6NNXF3vAHkDmxqeBa1789LB+EgTQ=="],
+    "@lanterna-rubra/declarative": ["@lanterna-rubra/declarative@0.4.0", "", { "dependencies": { "@lanterna-rubra/core": "0.4.0", "jsonc-parser": "^3.3.1", "yaml": "^2.9.1", "zod": "^4.6.7" } }, "sha512-GU0CasAnNSzkHnN/GKLIeJ/RkBpHS3B2sAgzn5kL/TthP2wvvAoVt1OckW/jRDEk/u1WS18tFgND3AHAay3Kqw=="],
 
-    "@lanterna-rubra/sdk": ["@lanterna-rubra/sdk@0.2.0", "", { "dependencies": { "@lanterna-rubra/core": "0.2.0", "@lanterna-rubra/declarative": "0.2.0", "zod": "^4.6.7" } }, "sha512-uxtS8utR0hU3uXOFSs8Moyxwc7G4DhjhCSIzWeG0Wqv6e6dmhVisqfdsLbsZHSHFIHhaQZa6zZFFDAAiV6CYWA=="],
+    "@lanterna-rubra/recipes-contents": ["@lanterna-rubra/recipes-contents@0.1.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": "^0.4.0" } }, "sha512-XSqiVeM3gbYp8/w+1KdW0855Ui9pnTMo21nLOP3oWjk058TUDhpFdcmZnOEonH03zmkOdedHuQ8u5NRxrnLHCA=="],
+
+    "@lanterna-rubra/recipes-docs": ["@lanterna-rubra/recipes-docs@0.1.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": "^0.4.0" } }, "sha512-vADRwKH/EU8NkehoByi4rhZhTCBCGsq5fUJ5n4rnWpvIuJxi77HTfDnfwcm/iwbAZHJUjC5p2Nxbwiynm54H1g=="],
+
+    "@lanterna-rubra/recipes-ownership": ["@lanterna-rubra/recipes-ownership@0.1.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": "^0.4.0" } }, "sha512-fdXKcW/PAB3Fphg3ezZeTQ9epu+N+9sOGvMVDKJugmJozFDfaNv68rfBfmG1siyJQexnvCXq7khyD5qplRnVIg=="],
+
+    "@lanterna-rubra/recipes-settings": ["@lanterna-rubra/recipes-settings@0.1.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": "^0.4.0" } }, "sha512-NwtT3eb8qCDlgXfifd0/tMvRPYB2b6uF7Yr4PDttu91url704RpkwklpqVOOatbM/KxVf4HzAXXvhng78GNAyw=="],
+
+    "@lanterna-rubra/sdk": ["@lanterna-rubra/sdk@0.4.0", "", { "dependencies": { "@lanterna-rubra/core": "0.4.0", "@lanterna-rubra/declarative": "0.4.0", "zod": "^4.6.7" } }, "sha512-5+XFFCDjqmUvMOIq0dB96dfKUej/clvFntMFWiMhQlPCsvonI5/yBuEI5fMCWd1EFtoX4OZY2qrgKVW83J1ggQ=="],
 
     "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
     "@types/node": ["@types/node@26.6.12", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg=="],
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
-
-    "diff": ["diff@9.0.0", "", {}, "sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw=="],
 
     "handlebars": ["handlebars@4.7.10", "", { "dependencies": { "minimist": "^1.2.8", "neo-async": "^2.6.2", "source-map": "^0.6.1", "wordwrap": "^1.0.0" }, "optionalDependencies": { "uglify-js": "^3.1.4" }, "bin": { "handlebars": "bin/handlebars" } }, "sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg=="],
 
