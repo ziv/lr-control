@@ -7,7 +7,7 @@ metadata:
 spec:
   selector:
     attributes:
-      full_name: ziv/help
+      full_name: ziv/12ft
   # Only the recipes that have a fix. For these the entry here decides, whole; every other
   # recipe is still decided by the baseline. `auto`: every run opens a pull request for a recipe
   # that fails here, within the limits of `remediation` in lanterna-rubra.yml.
