@@ -4,26 +4,38 @@
   "workspaces": {
     "": {
       "name": "control",
+      "dependencies": {
+        "@lanterna-rubra/recipes-contents": "^0.2.0",
+        "@lanterna-rubra/recipes-docs": "^0.2.0",
+        "@lanterna-rubra/recipes-ownership": "^0.2.0",
+        "@lanterna-rubra/recipes-settings": "^0.2.0",
+      },
       "devDependencies": {
-        "@lanterna-rubra/sdk": "^0.2.0",
+        "@lanterna-rubra/sdk": "^0.5.0",
         "@types/bun": "latest",
       },
     },
   },
   "packages": {
-    "@lanterna-rubra/core": ["@lanterna-rubra/core@0.2.0", "", { "dependencies": { "diff": "^9.0.0", "handlebars": "^4.7.10", "yaml": "^2.9.1" } }, "sha512-MhwrkiEVXB16vaI8IpEZ2qBSenzL6YrWBwKPD2kOanFuJrpMqWpqSxdUYPETFjkhsCo5C8m1GymrVaPV6w2x8Q=="],
+    "@lanterna-rubra/core": ["@lanterna-rubra/core@0.5.0", "", { "dependencies": { "handlebars": "^4.7.10", "yaml": "^2.9.1" } }, "sha512-MGtpTVtdZ/uYW3SFQgdjjX/ll0G772QJZehRO1hQvmmIOAyEKy+WWLzq6g2a/W+Xmwg//40240YTAN/Zr05Zkg=="],
 
-    "@lanterna-rubra/declarative": ["@lanterna-rubra/declarative@0.2.0", "", { "dependencies": { "@lanterna-rubra/core": "0.2.0", "jsonc-parser": "^3.3.1", "yaml": "^2.9.1", "zod": "^4.6.7" } }, "sha512-2HHvVc+0noxadwFkTPLEMe/+9GhapfD89JgSlqRaY3up+ZWEA0zXHDbkgn6NNXF3vAHkDmxqeBa1789LB+EgTQ=="],
+    "@lanterna-rubra/declarative": ["@lanterna-rubra/declarative@0.5.0", "", { "dependencies": { "@lanterna-rubra/core": "0.5.0", "jsonc-parser": "^3.3.1", "yaml": "^2.9.1", "zod": "^4.6.7" } }, "sha512-S+SJTp1igqIvEnMG4UoI/xmNIbyq9AinUWyZBJrazf9pnMGQWgxI+++ihfTcheScUJZhguUh9lyDESg/C29GkQ=="],
 
-    "@lanterna-rubra/sdk": ["@lanterna-rubra/sdk@0.2.0", "", { "dependencies": { "@lanterna-rubra/core": "0.2.0", "@lanterna-rubra/declarative": "0.2.0", "zod": "^4.6.7" } }, "sha512-uxtS8utR0hU3uXOFSs8Moyxwc7G4DhjhCSIzWeG0Wqv6e6dmhVisqfdsLbsZHSHFIHhaQZa6zZFFDAAiV6CYWA=="],
+    "@lanterna-rubra/recipes-contents": ["@lanterna-rubra/recipes-contents@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-t5rIz/1ttbB/C+e0l5zhq6uWnXvEM1IlKWnvc4GaZj3/egcjAUwvFBPbCt6lxPyJlyWTnxAnnED3/9lLkEZDRQ=="],
+
+    "@lanterna-rubra/recipes-docs": ["@lanterna-rubra/recipes-docs@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-mCIja+VW6YD0JKNVbgRBrWODs2gRcm9JPUebz9NK3I3Mq/swkoC3Vw+1UeolJlbBt7zhqGXPvcp51Sd98/G7ag=="],
+
+    "@lanterna-rubra/recipes-ownership": ["@lanterna-rubra/recipes-ownership@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-VEHjtcQhIOcTvcLuCRpehgaL3Fo4w+WYEFj41iYtytJxJIyhSYV/6gga5BbFQ+0sDplB1XFXSz6B2bFraoCjAw=="],
+
+    "@lanterna-rubra/recipes-settings": ["@lanterna-rubra/recipes-settings@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-pTh3JftpwRz4yjoB6Fbf404qI3IQ4qfTL8ZEaR27XdWQxzd8jdCnu+0rca3062kG0xJK78QvuEkHsbFVEy/Fww=="],
+
+    "@lanterna-rubra/sdk": ["@lanterna-rubra/sdk@0.5.0", "", { "dependencies": { "@lanterna-rubra/core": "0.5.0", "@lanterna-rubra/declarative": "0.5.0", "zod": "^4.6.7" } }, "sha512-t5TRVakpLAkvs75y8kXx8x9qKG8v6smIJN8twGfyUtFAfDjAhL8gAYo22azhIn+2v8ZVEYqQq7EBheuRy3p3XA=="],
 
     "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
     "@types/node": ["@types/node@26.6.12", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg=="],
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
-
-    "diff": ["diff@9.0.0", "", {}, "sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw=="],
 
     "handlebars": ["handlebars@4.7.10", "", { "dependencies": { "minimist": "^1.2.8", "neo-async": "^2.6.2", "source-map": "^0.6.1", "wordwrap": "^1.0.0" }, "optionalDependencies": { "uglify-js": "^3.1.4" }, "bin": { "handlebars": "bin/handlebars" } }, "sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg=="],
 

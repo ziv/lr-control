@@ -9,6 +9,17 @@
 apiVersion: lanterna-rubra/v1
 kind: Config
 
+# Packages of recipes that join the catalog: those of the community library. Each is a
+# dependency in package.json, at the version the lockfile holds. A package's recipes have its
+# namespace before their ids — "docs" for @lanterna-rubra/recipes-docs — and apply where a
+# policy names them.
+catalog:
+  packages:
+    - "@lanterna-rubra/recipes-contents"
+    - "@lanterna-rubra/recipes-docs"
+    - "@lanterna-rubra/recipes-ownership"
+    - "@lanterna-rubra/recipes-settings"
+
 # The accounts whose repositories are evaluated. The GitHub App must be installed on each.
 #
 # `mode: read-only` is also the default: the server reads, scores and reports, and opens no

@@ -26,45 +26,45 @@ spec:
     - id: changelog-exists
       enforcement: advisory
       fix: { mode: disabled }
-    - id: ci-workflow-exists
+    - id: contents.ci-pipeline-exists
       enforcement: enforced
       fix: { mode: disabled }
-    - id: codeowners-exists
+    - id: ownership.codeowners-exists
       enforcement: enforced
       fix: { mode: disabled }
-    - id: codeowners-members-valid
+    - id: ownership.codeowners-owners-exist
       enforcement: enforced
       fix: { mode: disabled }
-    - id: codeowners-syntax-valid
+    - id: ownership.codeowners-syntax-valid
       enforcement: enforced
       fix: { mode: disabled }
-    - id: default-branch-name
+    - id: settings.default-branch-name
       enforcement: enforced
       fix: { mode: disabled }
-    - id: default-branch-protected
+    - id: settings.default-branch-protected
       enforcement: enforced
       fix: { mode: disabled }
-    - id: default-branch-requires-review
+    - id: settings.default-branch-requires-review
       enforcement: enforced
       fix: { mode: disabled }
-    - id: gitignore-exists
+    - id: contents.gitignore-exists
       enforcement: enforced
       fix: { mode: disabled }
-    - id: license-exists
+    - id: docs.license-exists
       enforcement: enforced
       fix: { mode: disabled }
-    - id: no-large-binaries
+    - id: contents.no-large-files
       enforcement: enforced
       fix: { mode: disabled }
-    - id: readme-exists
+    - id: docs.readme-exists
       enforcement: enforced
       fix: { mode: disabled }
-    - id: recently-active
+    - id: settings.recently-active
       enforcement: enforced
       fix: { mode: disabled }
-    - id: repo-has-description
+    - id: settings.has-description
       enforcement: enforced
       fix: { mode: disabled }
-    - id: security-policy-exists
+    - id: docs.security-policy-exists
       enforcement: enforced
       fix: { mode: disabled }

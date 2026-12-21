@@ -8,19 +8,19 @@ spec:
   selector:
     attributes:
       full_name: ziv/12ft
-  # Only the recipes that have a fix. For these the entry here decides, whole; every other
+  # The recipes whose fixes are opened here. For these the entry here decides, whole; every other
   # recipe is still decided by the baseline. `auto`: every run opens a pull request for a recipe
   # that fails here, within the limits of `remediation` in lanterna-rubra.yml.
   recipes:
     - id: changelog-exists
       enforcement: advisory
       fix: { mode: auto }
-    - id: codeowners-members-valid
+    - id: ownership.codeowners-owners-exist
       enforcement: enforced
       fix: { mode: auto }
-    - id: gitignore-exists
+    - id: contents.gitignore-exists
       enforcement: enforced
       fix: { mode: auto }
-    - id: readme-exists
+    - id: docs.readme-exists
       enforcement: enforced
       fix: { mode: auto }
