@@ -5,10 +5,10 @@
     "": {
       "name": "control",
       "dependencies": {
-        "@lanterna-rubra/recipes-contents": "^0.2.0",
-        "@lanterna-rubra/recipes-docs": "^0.2.0",
-        "@lanterna-rubra/recipes-ownership": "^0.2.0",
-        "@lanterna-rubra/recipes-settings": "^0.2.0",
+        "@lanterna-rubra/recipes-contents": "^0.3.0",
+        "@lanterna-rubra/recipes-docs": "^0.3.0",
+        "@lanterna-rubra/recipes-ownership": "^0.3.0",
+        "@lanterna-rubra/recipes-settings": "^0.3.0",
       },
       "devDependencies": {
         "@lanterna-rubra/sdk": "^0.5.0",
@@ -21,13 +21,13 @@
 
     "@lanterna-rubra/declarative": ["@lanterna-rubra/declarative@0.5.0", "", { "dependencies": { "@lanterna-rubra/core": "0.5.0", "jsonc-parser": "^3.3.1", "yaml": "^2.9.1", "zod": "^4.6.7" } }, "sha512-S+SJTp1igqIvEnMG4UoI/xmNIbyq9AinUWyZBJrazf9pnMGQWgxI+++ihfTcheScUJZhguUh9lyDESg/C29GkQ=="],
 
-    "@lanterna-rubra/recipes-contents": ["@lanterna-rubra/recipes-contents@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-t5rIz/1ttbB/C+e0l5zhq6uWnXvEM1IlKWnvc4GaZj3/egcjAUwvFBPbCt6lxPyJlyWTnxAnnED3/9lLkEZDRQ=="],
+    "@lanterna-rubra/recipes-contents": ["@lanterna-rubra/recipes-contents@0.3.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.8.0" } }, "sha512-8xDQS+RXbdm05AD+526E91hs28IPQAMe4q1ZklBF1mxixfYIq1GBwcesaf5PNjrbj1OCoYbMHO8bgud4XkF6Qw=="],
 
-    "@lanterna-rubra/recipes-docs": ["@lanterna-rubra/recipes-docs@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-mCIja+VW6YD0JKNVbgRBrWODs2gRcm9JPUebz9NK3I3Mq/swkoC3Vw+1UeolJlbBt7zhqGXPvcp51Sd98/G7ag=="],
+    "@lanterna-rubra/recipes-docs": ["@lanterna-rubra/recipes-docs@0.3.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.8.0" } }, "sha512-gdj+QvW1psCPTZG0le5ixs18kuSdXLKjREawjsRegu3oj64PDNcfsXz5lrfxY5skeLwvovPe3IyBD3d6pTPQHw=="],
 
-    "@lanterna-rubra/recipes-ownership": ["@lanterna-rubra/recipes-ownership@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-VEHjtcQhIOcTvcLuCRpehgaL3Fo4w+WYEFj41iYtytJxJIyhSYV/6gga5BbFQ+0sDplB1XFXSz6B2bFraoCjAw=="],
+    "@lanterna-rubra/recipes-ownership": ["@lanterna-rubra/recipes-ownership@0.3.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.8.0" } }, "sha512-E0IhMjWcF42BU8y/hfM4buE98+6gtsff/MWDTPe7elkieSVI7Lkpgm80r/Kd2HH6u0+C2k0F+Bp+4yhUQ9oeUQ=="],
 
-    "@lanterna-rubra/recipes-settings": ["@lanterna-rubra/recipes-settings@0.2.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.7.0" } }, "sha512-pTh3JftpwRz4yjoB6Fbf404qI3IQ4qfTL8ZEaR27XdWQxzd8jdCnu+0rca3062kG0xJK78QvuEkHsbFVEy/Fww=="],
+    "@lanterna-rubra/recipes-settings": ["@lanterna-rubra/recipes-settings@0.3.0", "", { "peerDependencies": { "@lanterna-rubra/sdk": ">=0.5.0 <0.8.0" } }, "sha512-uOFR32FptdQ3AlMPTBdcevS3JfS33s8wUUhbSm7XvcijU/ELK1nA84AqJ9NE1jmuaMcLCuPt8f2ZJt6lnuoLbg=="],
 
     "@lanterna-rubra/sdk": ["@lanterna-rubra/sdk@0.5.0", "", { "dependencies": { "@lanterna-rubra/core": "0.5.0", "@lanterna-rubra/declarative": "0.5.0", "zod": "^4.6.7" } }, "sha512-t5TRVakpLAkvs75y8kXx8x9qKG8v6smIJN8twGfyUtFAfDjAhL8gAYo22azhIn+2v8ZVEYqQq7EBheuRy3p3XA=="],
 
