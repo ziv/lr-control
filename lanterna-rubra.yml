@@ -30,9 +30,6 @@ connections:
     provider: github
     organization: cho-js
     mode: read-only
-    # The trial of settings in the control repo: two repositories a minute, to see the pace
-    # follow this file. Without the field a connection at GitHub is paced at 700.
-    pacePerMinute: 12
   # Pull requests may be opened here. The mode is a connection's and holds for the whole
   # account, so the policies narrow it: policies/baseline.yml disables every fix everywhere,
   # and policies/help-fixes.yml allows them again in ziv/help alone.
@@ -57,13 +54,10 @@ access:
     # Only the logins named here: these accounts are personal ones and open-source
     # organizations, and membership of one is no reason to see the others.
     organizationMembers: false
-    users: []
-  badges: false
-
-# The most requests that create content the remediator makes on one connection.
-remediation:
-  requestsPerMinute: 30
-  requestsPerHour: 200
+    users: [ziv]
+  # A score badge for every repository, served without sign-in at an address that cannot be
+  # guessed.
+  badges: true
 
 # Every night at 01:00, only what changed; everything again once a week.
 schedule:
